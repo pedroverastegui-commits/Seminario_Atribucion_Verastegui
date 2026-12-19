@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usas este código, cítalo así."
+title: "Atribución multi-touch causal con aprendizaje profundo para optimizar la inversión en marketing multicanal bajo restricciones de privacidad"
+authors:
+  - family-names: "Verástegui Roca"
+    given-names: "Pedro Paul"
+    affiliation: "Universidad Nacional Mayor de San Marcos"
+version: 0.1.0
+date-released: 2026-12-16
+license: MIT

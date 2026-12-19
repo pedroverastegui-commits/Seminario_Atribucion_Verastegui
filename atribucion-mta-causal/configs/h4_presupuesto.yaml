@@ -1,0 +1,9 @@
+# H4: reducción del CPA en replay offline (episodio FEDS E4)
+hipotesis: H4
+fuente: criteo_attribution
+presupuestos: [0.5, 0.25, 0.125, 0.0625]
+contraste_principal: 0.25
+modelos: [last_click, markov, shapley, M2, M3]
+semillas: [1, 2, 3, 4, 5]
+umbral_reduccion_cpa: 0.05
+correccion_multiple: holm

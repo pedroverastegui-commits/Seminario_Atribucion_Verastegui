@@ -1,0 +1,9 @@
+# H3: no inferioridad en AUC (episodio FEDS E4)
+hipotesis: H3
+fuentes: [criteo_attribution, ga360]
+particion_temporal: [0.6, 0.2, 0.2]
+criteo: {top_campanas: 10, ventana_dias: 30}
+modelos: [M2, M3]
+semillas: [1, 2, 3, 4, 5]
+margen_no_inferioridad: 0.01
+prueba: delong_unilateral

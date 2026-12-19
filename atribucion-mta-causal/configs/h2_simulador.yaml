@@ -1,0 +1,13 @@
+# H2: atribución con verdad conocida (episodio FEDS E3)
+hipotesis: H2
+fuente: simulador
+n_users: 100000
+niveles_confusion: [bajo, medio, alto]
+contraste_principal: alto
+semillas: [1, 2, 3, 4, 5]
+particion: [0.6, 0.2, 0.2]
+max_len: 20
+modelos: [last_click, first_click, linear, time_decay, markov, shapley, M2, M3_ref, M3_seq]
+entrenamiento: {lr: 0.001, batch_size: 256, max_epochs: 50, patience: 5}
+umbral_reduccion_mae: 0.20
+bootstrap: {B: 1000, alpha: 0.05}

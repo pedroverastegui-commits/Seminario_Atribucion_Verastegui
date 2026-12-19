@@ -1,0 +1,10 @@
+# H5: robustez bajo privacidad (episodio FEDS E5)
+hipotesis: H5
+fuente: criteo_attribution
+ventanas: [diaria, semanal]
+retrasos_h: [24, 72]
+epsilons: [0.5, 1.0, 4.0]
+modelos: [last_click, M3]
+semillas: [1, 2, 3, 4, 5]
+umbral_retencion: 0.80
+correccion_multiple: holm
